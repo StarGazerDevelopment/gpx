@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gpx"
+version = "1.0.0"
+description = "Zero-dependency GPX parser/writer: tracks, routes, waypoints, distance, elevation gain/loss, CLI (stdlib only)"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+gpx = "gpx.gpx:main"
